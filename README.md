@@ -33,13 +33,14 @@ I run my own Proxmox homelab, and I secured it over **HTTPS using my own domain,
 
 ```
 index.html              the site
+archive/                old site versions
 .github/workflows/      automated checks
 .github/dependabot.yml  keeps GitHub Actions up to date
 ```
 
 ## Contact
 
-raafae21009@gmail.com | [LinkedIn](https://www.linkedin.com/in/raafae-saeed-jaan/) | [GitHub](https://github.com/raafae-sj)
+raafae21009@gmail.com | [LinkedIn](https://www.linkedin.com/in/raafae-sj/) | [GitHub](https://github.com/raafae-sj)
 
 ## Licence
 
