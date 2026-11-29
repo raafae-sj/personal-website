@@ -44,4 +44,4 @@ raafae@raafaeindustries.com | [LinkedIn](https://www.linkedin.com/in/raafae-sj/)
 
 ## Licence
 
-All rights reserved. Content, branding and design are mine; please ask before reusing.
+All rights reserved. Content, branding and design are mine.
