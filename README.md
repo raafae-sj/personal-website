@@ -24,8 +24,8 @@ I run my own Proxmox homelab, and I secured it over **HTTPS using my own domain,
 <!-- TODO: add specifics only if you want them public; write only what you actually did. -->
 - **What I did:** secured the Proxmox web interface with HTTPS on the `raafaeindustries.com` domain
 - **Why:** encrypted, trusted access with no browser warnings
-- **Certificate method / DNS setup:** `TODO` (e.g. which subdomain, how the certificate is issued and renewed)
-- **What I learned:** `TODO`
+- **Certificate method:** Let's Encrypt, issued with the Cloudflare DNS-01 challenge. Setup notes are in [homelab-infrastructure](https://github.com/raafae-sj/homelab-infrastructure).
+- **What I learned:** open Proxmox by the hostname that matches the certificate, not its IP, or the browser warns. DNS-01 validation uses temporary TXT records in Cloudflare, and Let's Encrypt staging is the safe way to test repeatedly.
 
 > Security note: this repo never contains internal IP addresses, API tokens, credentials or anything that would help someone attack the setup.
 
@@ -40,7 +40,7 @@ archive/                old site versions
 
 ## Contact
 
-raafae21009@gmail.com | [LinkedIn](https://www.linkedin.com/in/raafae-sj/) | [GitHub](https://github.com/raafae-sj)
+raafae@raafaeindustries.com | [LinkedIn](https://www.linkedin.com/in/raafae-sj/) | [GitHub](https://github.com/raafae-sj)
 
 ## Licence
 
