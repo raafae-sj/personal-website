@@ -1,0 +1,22 @@
+name: Check site
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: index.html exists
+        run: test -f index.html
+      - name: Validate HTML
+        run: npx --yes html-validate index.html
+        continue-on-error: true
+      - name: Block accidental secrets
+        run: |
+          if grep -rEI "(api[_-]?key|secret|token|password)\s*[:=]" --include=*.html --include=*.js --include=*.json . ; then
+            echo "Possible secret found"; exit 1
+          fi
