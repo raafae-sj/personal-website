@@ -278,7 +278,14 @@ const PROJECTS=[
 {title:"Automation & Digital Infrastructure",art:"flow",desc:"Workflows that remove repetitive work, plus the websites and online storefronts that support the ventures.",tools:["n8n","Automation","Web development","Self-hosting"],img:"",alt:"",study:null,link:"",linkLabel:""}
 ];
 const GH="https://github.com/raafae-sj";
-const TECH_REPOS=[]; /* add real items only: {type:"Repository"|"Documentation",title:"",text:"",tech:["Docker"],url:"https://github.com/raafae-sj/..."} */
+const TECH_REPOS=[
+{type:"Documentation",title:"homelab-infrastructure",text:"Documentation for my Proxmox homelab: hardware, services and trusted HTTPS with Let's Encrypt via Cloudflare DNS.",tech:["Proxmox","Let's Encrypt","Cloudflare"],url:"https://github.com/raafae-sj/homelab-infrastructure"},
+{type:"Documentation",title:"proxmox-web-interface-troubleshooting",text:"A real troubleshooting case study: Proxmox API authentication, VM networking, Glances server and client, systemd.",tech:["Proxmox","Glances","systemd"],url:"https://github.com/raafae-sj/proxmox-web-interface-troubleshooting"},
+{type:"Documentation",title:"tailscale",text:"Tailscale access control for the homelab: tags, least-privilege ACLs, an exit node and Serve vs Funnel.",tech:["Tailscale","ACLs","Networking"],url:"https://github.com/raafae-sj/tailscale"},
+{type:"Documentation",title:"rfx-homelab",text:"R.F.X., my homelab AI assistant built on Proxmox and n8n, including the Realtek NIC link-flapping fix.",tech:["n8n","Proxmox","Docker"],url:"https://github.com/raafae-sj/rfx-homelab"},
+{type:"Repository",title:"pc-flipping-guide",text:"A guide to buying, building, testing and selling PCs, with a no-dependency Node.js CLI for the ledger, PSU checks and profit estimates.",tech:["Node.js","CLI","PC hardware"],url:"https://github.com/raafae-sj/pc-flipping-guide"},
+{type:"Documentation",title:"How-to-Bypass-Windows-11-Check",text:"A practical Windows 11 installation guide for refurbishing PCs: local account setup and the hardware requirement checks.",tech:["Windows 11","Registry","Refurbishment"],url:"https://github.com/raafae-sj/How-to-Bypass-Windows-11-Check"}
+];
 /* ===== end editable ===== */
 const S='fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"';
 const ART={
