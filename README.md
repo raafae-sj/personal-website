@@ -14,7 +14,8 @@ Live site: https://raafaeindustries.com
 
 ## How it's built and hosted
 
-- Static site (`index.html`), deployed on **Cloudflare** with `raafaeindustries.com` attached
+- Static site (`index.html`), deployed on **Cloudflare Workers** by uploading `index.html` as a new deployment
+- The live site is the source of truth; `index.html` here is kept in step with it
 - Changes go to `main`; GitHub Actions checks every push and pull request
 
 ## Homelab security: securing Proxmox with a domain
