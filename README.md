@@ -1,5 +1,7 @@
 # Raafae SJ | Personal Website
 
+**Building ideas into real-world ventures.**
+
 The central site for Raafae SJ and **Raafae Industries Group**: my personal brand, ventures, technical projects and ideas.
 
 Live site: https://raafaeindustries.com
